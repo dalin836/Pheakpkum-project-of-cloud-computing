@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">Game session completed event flow</title>
+  <desc id="desc">Flutter client sends a result through an authenticated API to a Lambda function, which stores it in DynamoDB. Saved results can later notify leaderboard and achievement consumers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <style>
+      .box { rx: 14; stroke-width: 2; }
+      .title { font: 600 18px sans-serif; fill: #0f172a; text-anchor: middle; }
+      .sub { font: 14px sans-serif; fill: #334155; text-anchor: middle; }
+      .line { stroke: #475569; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .label { font: 13px sans-serif; fill: #475569; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="1100" height="300" fill="#f8fafc" rx="18"/>
+  <rect class="box" x="30" y="90" width="190" height="110" fill="#dbeafe" stroke="#60a5fa"/>
+  <text class="title" x="125" y="132">Flutter game</text>
+  <text class="sub" x="125" y="158">session completed</text>
+  <text class="sub" x="125" y="179">submit result</text>
+
+  <rect class="box" x="300" y="90" width="190" height="110" fill="#ede9fe" stroke="#8b5cf6"/>
+  <text class="title" x="395" y="132">API Gateway</text>
+  <text class="sub" x="395" y="158">JWT authentication</text>
+  <text class="sub" x="395" y="179">POST /game/results</text>
+
+  <rect class="box" x="570" y="90" width="200" height="110" fill="#dcfce7" stroke="#22c55e"/>
+  <text class="title" x="670" y="132">Lambda handler</text>
+  <text class="sub" x="670" y="158">validate · derive rewards</text>
+  <text class="sub" x="670" y="179">idempotent write</text>
+
+  <rect class="box" x="850" y="90" width="210" height="110" fill="#fef3c7" stroke="#f59e0b"/>
+  <text class="title" x="955" y="132">DynamoDB</text>
+  <text class="sub" x="955" y="158">user_id + session_id</text>
+  <text class="sub" x="955" y="179">durable result record</text>
+
+  <path class="line" d="M220 145 H290"/><text class="label" x="255" y="130">HTTPS</text>
+  <path class="line" d="M490 145 H560"/><text class="label" x="525" y="130">authenticated</text>
+  <path class="line" d="M770 145 H840"/><text class="label" x="805" y="130">conditional put</text>
+
+  <rect class="box" x="550" y="235" width="240" height="48" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text class="sub" x="670" y="265">Later: leaderboard · achievements</text>
+  <path class="line" d="M955 200 C955 255 810 259 800 259"/>
+</svg>
