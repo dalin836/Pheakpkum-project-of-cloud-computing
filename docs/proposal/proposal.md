@@ -123,7 +123,7 @@ Roster and role assignments below are copied from the team's existing Lambda pla
 
 | Task | Owner | Done when | Due |
 |---|---|---|---|
-| Confirm roster, roles, and student IDs | ENG DALIN and all members | Every row in section 6 is confirmed | 28 December 2026 |
-| Draw the AWS design in Archboard and export the SVG | RA SOCHEATEY with ENG DALIN reviewing | Read-only link opens and exported SVG matches the editor | 28 December 2026 |
-| Complete the one-month AWS Pricing Calculator estimate and screenshot | RA SOCHEATEY | Share link, total, top three costs, and screenshot are in section 5 | 28 December 2026 |
-| Review proposal and merge the reviewed pull request into the default branch | All members; ENG DALIN coordinates | Team approves the report and the merged default branch contains both required files | 28 December 2026 |
+| Confirm roster, roles, and student IDs | ENG DALIN and all members | Every row in section 6 is confirmed | 23 December 2026 |
+| Draw the AWS design in Archboard and export the SVG | RA SOCHEATEY with ENG DALIN reviewing | Read-only link opens and exported SVG matches the editor | 23 December 2026 |
+| Complete the one-month AWS Pricing Calculator estimate and screenshot | RA SOCHEATEY | Share link, total, top three costs, and screenshot are in section 5 | 23 December 2026 |
+| Review proposal and merge the reviewed pull request into the default branch | All members; ENG DALIN coordinates | Team approves the report and the merged default branch contains both required files | 23 December 2026 |
